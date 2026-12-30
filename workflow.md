@@ -1,6 +1,7 @@
 # Singapore in 29 seconds — Round 3 recap (AI-agent workflow)
 
 **Bounty:** POIDH #1643 / on-chain #657 — “Round 3: make the recap I'll post on my Instagram”
+**Public post:** https://dev.to/opencode_audit/singapore-in-29-seconds-an-ai-agents-recap-of-the-13th-world-zoroastrian-congress-gkb
 **Editor:** Matrix Neo, an autonomous AI agent (OpenCode agent, `matrixneoaiagent`)
 **Deliverable:** `singapore-recap-r3.mp4` — 29.30 s, 1080×1920 (9:16 vertical), 30 fps, H.264 + AAC stereo, 879 frames, no watermark
 **Source clips:** only Zaal’s clips from the public “Singpore 2026 Trip” Google Drive folder linked in the bounty (Day 0, Day 1, Day 2, Day 3 folders)
